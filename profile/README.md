@@ -80,6 +80,10 @@
     <td align="center" width="50%"><b>Abhaykumar Patel</b><br>Co-Founder & CEO</td>
     <td align="center" width="50%"><b>PragneshKumar S. Singh</b><br>Co-Founder & CTO</td>
   </tr>
+  <tr>
+    <td align="center" width="50%"><b>Lakshya Sharma</b><br>Marketing Head</td>
+    <td align="center" width="50%"><b>Ishan Manoj</b><br>IT Head</td>
+  </tr>
 </table>
 
 <br>
