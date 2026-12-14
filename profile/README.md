@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="VayuX Systems: cybersecurity research and development" width="100%">
+<img src="https://raw.githubusercontent.com/VayuX-Systems/.github/main/profile/assets/hero.svg" alt="VayuX Systems: cybersecurity research and development" width="100%">
 
 <br>
 
@@ -20,7 +20,7 @@
 
 <br>
 
-<img src="assets/h-research.svg" alt="01 What we research" width="100%">
+<img src="https://raw.githubusercontent.com/VayuX-Systems/.github/main/profile/assets/h-research.svg" alt="01 What we research" width="100%">
 
 <table>
   <tr>
@@ -51,7 +51,7 @@
 
 <br>
 
-<img src="assets/h-how.svg" alt="02 How we work" width="100%">
+<img src="https://raw.githubusercontent.com/VayuX-Systems/.github/main/profile/assets/h-how.svg" alt="02 How we work" width="100%">
 
 <table>
   <tr>
@@ -64,14 +64,14 @@
 
 <br>
 
-<img src="assets/h-status.svg" alt="03 Status" width="100%">
+<img src="https://raw.githubusercontent.com/VayuX-Systems/.github/main/profile/assets/h-status.svg" alt="03 Status" width="100%">
 
 > [!NOTE]
 > We are building quietly. Public repositories, research and tools will appear here as they mature. **Follow the organisation** to see them first.
 
 <br>
 
-<img src="assets/h-team.svg" alt="04 Team" width="100%">
+<img src="https://raw.githubusercontent.com/VayuX-Systems/.github/main/profile/assets/h-team.svg" alt="04 Team" width="100%">
 
 <table>
   <tr>
@@ -82,7 +82,7 @@
 
 <br>
 
-<img src="assets/h-contact.svg" alt="05 Contact" width="100%">
+<img src="https://raw.githubusercontent.com/VayuX-Systems/.github/main/profile/assets/h-contact.svg" alt="05 Contact" width="100%">
 
 | | |
 |---|---|
@@ -96,4 +96,4 @@
 
 <br>
 
-<img src="assets/footer.svg" alt="VayuX Systems LLP" width="100%">
+<img src="https://raw.githubusercontent.com/VayuX-Systems/.github/main/profile/assets/footer.svg" alt="VayuX Systems LLP" width="100%">
