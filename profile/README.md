@@ -66,10 +66,21 @@
 
 <br>
 
-<img src="https://raw.githubusercontent.com/VayuX-Systems/.github/main/profile/assets/h-status.svg" alt="03 Status" width="100%">
+<img src="https://raw.githubusercontent.com/VayuX-Systems/.github/main/profile/assets/h-status.svg" alt="03 Open source" width="100%">
+
+### Sampati — compliance automation, India-first
+
+**[Sampati CE](https://github.com/VayuX-Systems/Sampati-CE)** is our open-source, local-first compliance automation platform: a Rust core, Next.js dashboard and **8 pre-installed framework packs** — DPDP, CERT-In, ISO 27001, NIST CSF, CIS, GDPR, Essential Eight and IT Act SPDI — mapped to official sources and being strengthened through independent expert review.
+
+**[Sampati Plugin SDK](https://github.com/VayuX-Systems/sampati-plugin-sdk)** lets developers build isolated platform and compliance plugins for Sampati CE, with frozen v1 JSON schemas, a stdio protocol and CLI scaffolding.
+
+| Project | What it is | Licence |
+|---|---|---|
+| [Sampati CE](https://github.com/VayuX-Systems/Sampati-CE) | Self-hosted compliance automation platform | AGPL-3.0 |
+| [Sampati Plugin SDK](https://github.com/VayuX-Systems/sampati-plugin-sdk) | SDK for building Sampati plugins | MIT |
 
 > [!NOTE]
-> We are building quietly. Public repositories, research and tools will appear here as they mature. **Follow the organisation** to see them first.
+> We are building quietly in Vadodara. **Star Sampati CE** and follow the organisation to see new packs, plugins and research as they mature.
 
 <br>
 
