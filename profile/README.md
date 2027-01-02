@@ -25,7 +25,7 @@ We build security and compliance tooling for the way Indian organisations actual
 **Sampati Enterprise (EE)** is the private, commercial edition. Its catalogue extends to **60+ framework packs**, alongside the additional controls and support that regulated and larger organisations need. To be clear about the distinction: **the 60+ figure is an Enterprise figure — the open-source CE ships 8 packs, and we do not count EE packs in CE claims.** Start with the CE, read the code, and talk to us about EE only if you outgrow it.
 
 - **Try the CE:** [github.com/VayuX-Systems/Sampati-CE](https://github.com/VayuX-Systems/Sampati-CE)
-- **58 verified plugins:** [github.com/Sampati-Plugins](https://github.com/Sampati-Plugins) — official read-only evidence collectors, from AWS and GitHub to Tally, Razorpay, MSG91, and Zoho
+- **55+ verified plugins:** [github.com/Sampati-Plugins](https://github.com/Sampati-Plugins) — official read-only evidence collectors, from AWS and GitHub to Tally, Razorpay, MSG91, and Zoho
 - **Build on it:** [Sampati Plugin SDK](https://github.com/VayuX-Systems/sampati-plugin-sdk) (MIT) — frozen v1 JSON schemas, a stdio protocol, CLI scaffolding and a curated marketplace
 - **Enterprise enquiries:** [hello@vayuxsystems.com](mailto:hello@vayuxsystems.com) · [vayuxsystems.com](https://vayuxsystems.com)
 
@@ -35,9 +35,9 @@ We build security and compliance tooling for the way Indian organisations actual
 |---|---|
 | [Sampati-CE](https://github.com/VayuX-Systems/Sampati-CE) | Open-source compliance automation platform — 8 framework packs, local-first (AGPL-3.0) |
 | [sampati-plugin-sdk](https://github.com/VayuX-Systems/sampati-plugin-sdk) | Rust + TypeScript SDK for isolated Sampati plugins (MIT) |
-| [Sampati-Plugins](https://github.com/Sampati-Plugins) | 58 verified plugins — read-only evidence collectors for cloud, identity, developer tools, CRM, payments, observability, security, productivity, and India tools such as Tally, Razorpay, MSG91, and Zoho |
+| [Sampati-Plugins](https://github.com/Sampati-Plugins) | 55+ verified plugins — read-only evidence collectors for cloud, identity, developer tools, CRM, payments, observability, security, productivity, and India tools such as Tally, Razorpay, MSG91, and Zoho |
 
-**58 verified plugins** — the official plugins maintained in the [Sampati-Plugins](https://github.com/Sampati-Plugins) organisation. Plugins published outside that organisation are unverified until maintainer review. "Verified" means official and maintained by VayuX Systems; it does not mean every plugin has been tested against a live vendor account. Every one of them is **read-only by design** — they collect evidence; they do not change your systems. Browse them by category in the [Sampati-Plugins organisation](https://github.com/Sampati-Plugins).
+**55+ verified plugins** — the official plugins maintained in the [Sampati-Plugins](https://github.com/Sampati-Plugins) organisation. Plugins published outside that organisation are unverified until maintainer review. "Verified" means official and maintained by VayuX Systems; it does not mean every plugin has been tested against a live vendor account. Every one of them is **read-only by design** — they collect evidence; they do not change your systems. Browse them by category in the [Sampati-Plugins organisation](https://github.com/Sampati-Plugins).
 
 ## What we research
 
